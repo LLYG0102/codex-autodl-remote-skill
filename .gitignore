@@ -1,0 +1,13 @@
+.DS_Store
+*.log
+*.tmp
+
+# Never commit credentials.
+.codex/
+auth.json
+id_*
+*.pem
+*.key
+
+# Local packaging artifacts.
+*.tar.gz

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Codex AutoDL Remote"
+  short_description: "Connect AutoDL SSH servers to Codex"
+  default_prompt: "Use $codex-autodl-remote to connect my AutoDL SSH server as a Codex remote project."
