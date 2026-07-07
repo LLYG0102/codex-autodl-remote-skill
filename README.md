@@ -6,6 +6,28 @@
 
 这个项目把一次完整跑通的 AutoDL 远程配置流程封装成 Codex skill：固定 SSH alias、密码登录改 SSH key、通过本机 VPN做 SSH 反向 SOCKS 代理、远端安装 Codex、同步本机 `~/.codex/auth.json`、处理 token 过期，并最终在 Codex App 中把远端目录作为项目打开。
 
+## 快速开始
+
+如果你正在和 Codex 对话，直接把这一句发给 Codex：
+
+```text
+请从 https://github.com/LLYG0102/codex-autodl-remote-skill 安装这个 Codex skill 到本机，然后用 $codex-autodl-remote 帮我接入我的 AutoDL 服务器。
+```
+
+如果你想自己在终端一行安装：
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/LLYG0102/codex-autodl-remote-skill/main/install.sh | bash
+```
+
+安装后重启 Codex，再说：
+
+```text
+用 $codex-autodl-remote 帮我接入这台 AutoDL 服务器：ssh -p 56590 root@connect.example.com
+```
+
+把示例里的 SSH 命令换成你的 AutoDL 连接命令即可。
+
 ## 为什么需要它
 
 AutoDL 和类似租用 GPU 云服务器的场景通常有几个麻烦点：
@@ -48,7 +70,13 @@ Codex 会按流程带你完成连接、代理、认证、目录和项目配置�
 
 ## 安装
 
-克隆仓库后运行：
+推荐直接用一行安装：
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/LLYG0102/codex-autodl-remote-skill/main/install.sh | bash
+```
+
+或者克隆仓库后运行：
 
 ```bash
 ./install.sh

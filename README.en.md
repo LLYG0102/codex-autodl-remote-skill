@@ -6,6 +6,28 @@ Connect an AutoDL SSH/GPU server to Codex as a remote project with one guided pr
 
 This repository packages a tested AutoDL remote setup workflow as a Codex skill. It covers stable SSH aliases, password-to-key login, reverse SOCKS proxying through a local VPN/QuickQ connection, remote Codex installation, syncing the local `~/.codex/auth.json`, handling token expiration, and finally opening the remote directory as a Codex App remote project.
 
+## Quick Start
+
+If you are already talking to Codex, send this one sentence:
+
+```text
+Install this Codex skill from https://github.com/LLYG0102/codex-autodl-remote-skill on my machine, then use $codex-autodl-remote to connect my AutoDL server.
+```
+
+If you prefer a terminal one-liner:
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/LLYG0102/codex-autodl-remote-skill/main/install.sh | bash
+```
+
+Restart Codex after installation, then ask:
+
+```text
+Use $codex-autodl-remote to connect this AutoDL server: ssh -p 56590 root@connect.example.com
+```
+
+Replace the example SSH command with your own AutoDL connection command.
+
 ## Why this exists
 
 AutoDL and similar rented GPU servers usually have a few rough edges:
@@ -48,7 +70,13 @@ If the server supports SSH and normal Linux user-space commands, this skill shou
 
 ## Installation
 
-Clone the repository and run:
+Use the one-line installer:
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/LLYG0102/codex-autodl-remote-skill/main/install.sh | bash
+```
+
+Or clone the repository and run:
 
 ```bash
 ./install.sh
