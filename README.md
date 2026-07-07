@@ -4,7 +4,7 @@
 
 让 Codex 一句话带你把 AutoDL SSH/GPU 服务器接成本地 Codex remote project。
 
-这个项目把一次完整跑通的 AutoDL 远程配置流程封装成 Codex skill：固定 SSH alias、密码登录改 SSH key、通过本机 VPN做 SSH 反向 SOCKS 代理、远端安装 Codex、同步本机 `~/.codex/auth.json`、处理 token 过期，并最终在 Codex App 中把远端目录作为项目打开。
+这个项目把一次完整跑通的 AutoDL 远程配置流程封装成 Codex skill：固定 SSH alias、密码登录改 SSH key、通过本机 VPN/QuickQ 做 SSH 反向 SOCKS 代理、远端安装 Codex、同步本机 `~/.codex/auth.json`、处理 token 过期，并最终在 Codex App 中把远端目录作为项目打开。
 
 ## 快速开始
 
