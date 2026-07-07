@@ -4,7 +4,7 @@
 
 让 Codex 一句话带你把 AutoDL SSH/GPU 服务器接成本地 Codex remote project。
 
-这个项目把一次完整跑通的 AutoDL 远程配置流程封装成 Codex skill：固定 SSH alias、密码登录改 SSH key、通过本机 VPN/QuickQ 做 SSH 反向 SOCKS 代理、远端安装 Codex、同步本机 `~/.codex/auth.json`、处理 token 过期，并最终在 Codex App 中把远端目录作为项目打开。
+这个项目把一次完整跑通的 AutoDL 远程配置流程封装成 Codex skill：固定 SSH alias、密码登录改 SSH key、通过本机 VPN做 SSH 反向 SOCKS 代理、远端安装 Codex、同步本机 `~/.codex/auth.json`、处理 token 过期，并最终在 Codex App 中把远端目录作为项目打开。
 
 ## 为什么需要它
 
@@ -14,7 +14,7 @@ AutoDL 和类似租用 GPU 云服务器的场景通常有几个麻烦点：
 - 服务器在国内网络环境中，直接登录或使用 Codex 可能访问不了 OpenAI/ChatGPT。
 - Codex App 的 SSH remote 需要非交互式 SSH，密码登录经常失败。
 - 远端 `auth.json` 可能过期，导致 `auth.openai.com/oauth/token` 报错。
-- 长任务要在服务器上跑，但希望 Codex 的操作体验仍留在本地客户端。
+- **长任务要在服务器上跑，但希望 Codex 的操作体验仍留在本地客户端。**
 
 这个 skill 的目标是把这些步骤变成可复用流程。安装后，你可以直接对 Codex 说：
 
